@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>text formatting and lists</title>
+</head>
+<body>
+    <p>this is a normal text</p>
+    <p>this is a <b>normal</b> text</p>
+    <p>this is a <i >normal</i>text</p>
+    <p>this is a <big>normal</big> text</p>
+    <p>this is a <ins >normal</ins> text</p>
+    <p>this is a <small>normal</small>text</p>
+    <p>this is a <mark >normal</mark> text</p>
+    <p>this is a <sup >normal</sup> text</p>
+    <p>this is a <sub>normal</sub>text</p>
+
+    <h4>Unordered list</h4>
+    <ul>
+        <li>pizza</li>
+        <li>tomato</li>
+        <li>meat
+           <ul >
+            <li>ham</li>
+            <li>chicken</li>
+           </ul>
+        </li>
+    </ul>
+
+    <h4>ordered list</h4>
+    <ol>
+        <li>pizza</li>
+        <li>tomato</li>
+        <li>meat</li>
+    </ol>
+    
+
+    <h4>description list</h4>
+    <dl>
+        <dt>html </dt>
+        <dd>this adds structure</dd>
+    </dl>
+</body>
+</html>
